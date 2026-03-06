@@ -1,0 +1,14 @@
+Hi Ben here from BrightSpark Electrical again.
+
+During onboarding we wanted to clarify a few things.
+
+Our business hours actually start earlier than we mentioned.
+We are open Monday to Friday from 7 am to 6 pm.
+
+Emergency calls should include panel failures,
+burning smell from wiring, or total electrical outages.
+
+For job scheduling we use Jobber CRM.
+
+If there is an emergency the call should transfer to Ben first,
+and if he is unavailable it should transfer to the backup technician.

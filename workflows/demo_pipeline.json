@@ -1,0 +1,26 @@
+{
+  "name": "Demo Call Pipeline",
+  "description": "Processes demo transcripts and generates v1 agent configuration",
+  "steps": [
+    {
+      "step": 1,
+      "name": "Load Demo Transcript",
+      "action": "Read transcript files from dataset/demo_calls/"
+    },
+    {
+      "step": 2,
+      "name": "Extract Account Memo",
+      "script": "scripts/extract_account_memo.py"
+    },
+    {
+      "step": 3,
+      "name": "Generate Agent Spec",
+      "script": "scripts/generate_agent_spec.py"
+    },
+    {
+      "step": 4,
+      "name": "Store Outputs",
+      "location": "outputs/accounts/<account_id>/v1/"
+    }
+  ]
+}

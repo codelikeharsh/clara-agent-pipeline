@@ -1,0 +1,31 @@
+{
+  "name": "Onboarding Update Pipeline",
+  "description": "Processes onboarding transcripts and updates agent configuration",
+  "steps": [
+    {
+      "step": 1,
+      "name": "Load Onboarding Transcript",
+      "action": "Read transcript files from dataset/onboarding_calls/"
+    },
+    {
+      "step": 2,
+      "name": "Apply Onboarding Updates",
+      "script": "scripts/apply_onboarding_patch.py"
+    },
+    {
+      "step": 3,
+      "name": "Regenerate Agent Spec",
+      "script": "scripts/generate_agent_spec.py"
+    },
+    {
+      "step": 4,
+      "name": "Store Outputs",
+      "location": "outputs/accounts/<account_id>/v2/"
+    },
+    {
+      "step": 5,
+      "name": "Generate Changelog",
+      "file": "outputs/accounts/<account_id>/changes.md"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "account_id": "",
+  "company_name": "",
+  "office_address": "",
+
+  "business_hours": {
+    "days": [],
+    "start": "",
+    "end": "",
+    "timezone": ""
+  },
+
+  "services_supported": [],
+
+  "emergency_definition": [],
+
+  "emergency_routing_rules": {
+    "primary_contact": "",
+    "secondary_contact": "",
+    "transfer_order": [],
+    "notes": ""
+  },
+
+  "non_emergency_routing_rules": {
+    "during_hours": "",
+    "after_hours": ""
+  },
+
+  "call_transfer_rules": {
+    "timeout_seconds": "",
+    "retry_attempts": "",
+    "failure_message": ""
+  },
+
+  "integration_constraints": [],
+
+  "after_hours_flow_summary": "",
+
+  "office_hours_flow_summary": "",
+
+  "questions_or_unknowns": [],
+
+  "notes": ""
+}
